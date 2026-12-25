@@ -9,6 +9,7 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "fastmcp>=4.2.8",
+    "psycopg[binary]>=3.3.11",
 ]
 
 [project.scripts]
